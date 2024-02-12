@@ -1,3 +1,16 @@
+
+
+![image](https://github.com/katerinetabordataborda/cuaderno82/assets/126509160/a3d64b0f-97e0-4dbc-8971-2050a90edbff)
+
+
+
+
+
+
+
+
+
+
 Nombre del libro: Antes de Diciembre 
 Autora: Joana Marcus 
 **29-01-2024**
