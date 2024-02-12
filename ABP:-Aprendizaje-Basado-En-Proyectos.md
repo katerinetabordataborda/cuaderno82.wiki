@@ -2,3 +2,5 @@
 Mi equipo de trabajo:
 
 Katerine Taborda 
+
+Propuesta #1: 
