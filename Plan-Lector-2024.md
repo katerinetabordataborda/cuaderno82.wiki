@@ -1,0 +1,8 @@
+Nombre del libro: Antes de Diciembre 
+Autora: Joana Marcus 
+**29-01-2024**
+me esperaba una despedida mas emotiva, pero limito adarme, un ultimo beso en la mejilla y meterse a su coche, me despedí con la mano mientras el me sonreía y aceleraba, marchándose 
+**05-02-2024**
+el diario de Noah, la ultima canción, un paseo recordar, el viaje mas largo, cuando te encuentres, si te gusta, a mi madre le encanta me explico. tiene todos los libros y sus películas, ya que los se de memoria, pero no me sonaba ninguna... 
+**12-02-2024**
+a las tres de la mañana apoyada en la pared de la cama, estaba viendo el final de la Bella y la Bestia, también hablamos intento ver cenicienta...
