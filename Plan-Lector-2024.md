@@ -8,9 +8,6 @@
 
 
 
-
-
-
 Nombre del libro: Antes de Diciembre 
 Autora: Joana Marcus 
 **29-01-2024**
