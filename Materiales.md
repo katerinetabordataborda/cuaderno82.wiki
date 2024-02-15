@@ -17,3 +17,6 @@ materia prima, posteriormente se convierte en un material, y con los materiales
 construimos el producto tecnológico.
 Te recordamos que al final tienes un enlace con ejercicios online para que repases el
 tema que vamos a ver.
+
+![image](https://github.com/katerinetabordataborda/cuaderno82/assets/126509160/b965b9d4-6401-4877-a9e4-b58415b60312)
+
