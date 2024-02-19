@@ -24,3 +24,17 @@ materia prima, posteriormente se convierte en un material, y con los materiales
 construimos el producto tecnológico.
 ![image](https://github.com/katerinetabordataborda/cuaderno82/assets/126509160/b965b9d4-6401-4877-a9e4-b58415b60312)
 
+Propiedades Eléctricas de los Materiales
+Determinan el comportamiento de un material cuando pasa por el la corriente
+eléctrica.
+
+Una propiedad eléctrica es la llamada conductividad, que es la propiedad que tienen
+los materiales para transmitir la corriente eléctrica. En función de ella los materiales
+pueden ser:
+
+**Conductores:** Lo son si permiten el paso de la corriente fácilmente por ellos.
+
+**Aislantes:** Lo son si no permiten fácilmente el paso de la corriente por ellos.
+
+**Semiconductores:** se dicen que son semiconductores si solo permiten el paso de la
+corriente por ellos en determinadas condiciones.
