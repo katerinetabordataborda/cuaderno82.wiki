@@ -48,3 +48,25 @@ más utilizado es el silicio, especialmente en la industria electrónica e infor
 ser el más abundante en la naturaleza y el que mejor se comporta a altas
 temperaturas.
 
+**Propiedades Mecánicas**
+
+Estas quizás son las más importantes, ya que nos describen el comportamiento de los
+materiales cuando son sometidos a las acciones de fuerzas exteriores.
+Una propiedad muy general de este tipo es la resistencia mecánica, que es la
+resistencia que presenta un material ante fuerzas externas. Algunas más concretas
+son:
+
+**Elasticidad:** propiedad de los materiales de recuperar su forma original cuando deja de
+actuar sobre ellos la fuerza que los deformaba.
+Un material muy elástico, después de hacer una fuerza sobre él y deformarlo, al soltar
+la fuerza vuelve a su forma original.
+Lo contrario a esta propiedad sería la plasticidad.
+
+**Plasticidad:** propiedad de los cuerpos para adquirir deformaciones permanentes.
+
+**Maleabilidad:** facilidad de un material para extenderse en láminas o planchas.
+
+**Ductilidad:** propiedad de un material para extenderse formando cables o hilos.
+
+**Dureza:** es la resistencia que opone un material a dejarse rayar por otro.
+ El más duro es el diamante
