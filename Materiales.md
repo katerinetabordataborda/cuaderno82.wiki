@@ -38,3 +38,13 @@ pueden ser:
 
 **Semiconductores:** se dicen que son semiconductores si solo permiten el paso de la
 corriente por ellos en determinadas condiciones.
+
+“Un semiconductor es todo aquel material que, dependiendo de las circunstancias —
+temperatura, presión, radiación y campos magnéticos—, puede actuar como
+conductor, permitiendo el paso de la corriente, o como aislante, impidiendo el paso
+de la misma. Los semiconductores, por tanto, se diferencian de los conductores en que
+pueden ejercer ambas funciones al mismo tiempo. En la actualidad, el semiconductor
+más utilizado es el silicio, especialmente en la industria electrónica e informática, por
+ser el más abundante en la naturaleza y el que mejor se comporta a altas
+temperaturas.
+
