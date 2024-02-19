@@ -74,3 +74,5 @@ Lo contrario a esta propiedad sería la plasticidad.
 
 **escala de la dureza de los materiales llamada escala de Mohs:**
 
+![escala de los materiales](https://github.com/katerinetabordataborda/cuaderno82/assets/126509160/b2bca59e-4c94-4a3d-a8da-2b38578a4e19)
+
