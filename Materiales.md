@@ -24,7 +24,8 @@ materia prima, posteriormente se convierte en un material, y con los materiales
 construimos el producto tecnológico.
 ![image](https://github.com/katerinetabordataborda/cuaderno82/assets/126509160/b965b9d4-6401-4877-a9e4-b58415b60312)
 
-Propiedades Eléctricas de los Materiales
+**Propiedades Eléctricas de los Materiales**
+
 Determinan el comportamiento de un material cuando pasa por el la corriente
 eléctrica.
 
