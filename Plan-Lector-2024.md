@@ -16,3 +16,10 @@ me esperaba una despedida mas emotiva, pero limito adarme, un ultimo beso en la 
 el diario de Noah, la ultima canción, un paseo recordar, el viaje mas largo, cuando te encuentres, si te gusta, a mi madre le encanta me explico. tiene todos los libros y sus películas, ya que los se de memoria, pero no me sonaba ninguna... 
 **12-02-2024**
 a las tres de la mañana apoyada en la pared de la cama, estaba viendo el final de la Bella y la Bestia, también hablamos intento ver cenicienta...
+**19-02-2024**
+me desperté el móvil de la oreja un momento antes de volver con ella
+-Hola mamá. yo también te echo de menos.
+- se puede saber por que no me has llamado?
+¡ya llevas una semana ahí!
+- pero si llegue ayer por la tarde
+para mi ha sido una eternidad, me aseguro dramáticamente...  
