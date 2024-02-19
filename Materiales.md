@@ -70,4 +70,7 @@ Lo contrario a esta propiedad sería la plasticidad.
 **Ductilidad:** propiedad de un material para extenderse formando cables o hilos.
 
 **Dureza:** es la resistencia que opone un material a dejarse rayar por otro.
- El más duro es el diamante
+ El más duro es el diamante.
+
+**escala de la dureza de los materiales llamada escala de Mohs:**
+
