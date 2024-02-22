@@ -2,6 +2,7 @@
 Mi equipo de trabajo:
 
 **-**Katerine Taborda 
+
 **-**Marilyn Vázquez  
 
 **Propuesta #1:** 
